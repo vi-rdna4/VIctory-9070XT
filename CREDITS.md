@@ -1,0 +1,108 @@
+# Credits
+
+This repository starts from one fresh commit, so the history of the trees it is built on is
+not repeated here. Their authors are. Below, every author name found in the history of
+[VIctory](https://github.com/Marvisak/VIctory) and of the forks this tree comes from
+(fxceless/victory-fork, avatarmanz/VIctory-7900XTX, cool_fox), as recorded in their commits,
+in alphabetical order. The forks we ported pieces from are named in the README.
+
+Thank you.
+
+- 9hvn9yt2vk-netizen
+- Abdellah K.
+- Advait Palve
+- AgneyaK
+- AlanQiang0418
+- alessiodeia
+- Andrea Casale
+- AnoHunted
+- artor410
+- ashrafsdrop
+- Aws
+- BaggyALPHA
+- BastienRdz
+- Bloxive
+- broccolize
+- bvtterbroot
+- Calvix2k
+- Carlos Sant'Anna
+- Claude
+- codec_d
+- Codex
+- cxccxc
+- Dathinel
+- David Palacios
+- Devin
+- Diego
+- divyeshganta
+- DocBlack89
+- DoubleD17
+- Duff
+- EatCodeSleep2
+- Eduardo Bertozzi
+- Enzo Souza Duarte
+- Exorion
+- fever308
+- FIocker
+- fluffyflattershy-afk
+- fuzeofficial
+- fxceless
+- Giuseppe Rainone
+- HailLucifer666
+- Henrique Bueno
+- heromike405-arch
+- hophaver
+- ifBars
+- imjustprism
+- ismailchaka1
+- itsRevela
+- jaschinski97-ops
+- Jeremy Goldberg
+- julio
+- KoLolX3
+- lameloball2813-ui
+- LaunchDoesntCode
+- LF2000 Builder
+- lordon1a
+- Louis Faust
+- LUIS LARIOS
+- Luiz Neves
+- Luiz Otavio Mello de Campos
+- Lyrnc
+- Maledetto
+- Manuel Pérez
+- Maraco91
+- marquezini
+- Marvis
+- meower
+- mgunes1311-lab
+- moe-miau
+- nathanbzrr
+- nino-exe
+- Nixitov
+- Noname0202
+- Nostyxx
+- NuraadGit
+- oddiums
+- Omeya Sawant
+- Pedro Fortunato
+- pes7
+- pgm1207
+- quaternion
+- r4.
+- raffclar
+- Saitken91
+- SlopComp
+- spacede
+- superboynick
+- tedin7
+- Tex
+- TG0000
+- Thomas Askharoun
+- Vanthys
+- Vax
+- Vyacheslav Venglovsky
+- warmooff-ops
+- Yaekai
+- ZazaJr24
+- 给伊莉雅补魔
